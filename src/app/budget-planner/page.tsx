@@ -115,12 +115,12 @@ function InputRow({ icon: Icon, value, onChange, currencyText, translatedLabel }
   );
 }
 
-const PctBar = ({ label, pct, target, color }: { label: string; pct: number; target: number; color: string }) => (
+const PctBar = ({ label, pct, target, color, targetLabel }: { label: string; pct: number; target: number; color: string; targetLabel?: string }) => (
   <div>
     <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 6 }}>
       <span style={{ fontSize: 12, fontWeight: 700, color: 'var(--text-secondary)' }}>{label}</span>
       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-        <span style={{ fontSize: 11, fontWeight: 600, color: 'var(--text-faint)' }}>Target {target}%</span>
+        <span style={{ fontSize: 11, fontWeight: 600, color: 'var(--text-faint)' }}>{targetLabel || 'Target'} {target}%</span>
         <span style={{ fontSize: 13, fontWeight: 800, color: pct > target ? '#E74C3C' : '#00A884' }}>{Math.round(pct)}%</span>
       </div>
     </div>
@@ -395,9 +395,9 @@ export default function BudgetPlanner() {
             <div style={{ background: 'white', border: '1px solid var(--border-subtle)', borderRadius: 'var(--radius-xl)', padding: 'var(--space-5)', marginBottom: 'var(--space-4)', boxShadow: 'var(--shadow-xs)' }}>
               <p style={{ fontWeight: 700, color: 'var(--text-primary)', fontSize: 'var(--text-sm)', marginBottom: 'var(--space-4)' }}>{t("50/30/20 Analysis")}</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
-                <PctBar label={t("Needs")} pct={needsPct} target={50} color="#2563EB" />
-                <PctBar label={t("Wants")} pct={wantsPct} target={30} color="#F39C12" />
-                <PctBar label={t("Savings")} pct={savePct} target={20} color="#00A884" />
+                <PctBar label={t("Needs")} pct={needsPct} target={50} color="#2563EB" targetLabel={t("Target")} />
+                <PctBar label={t("Wants")} pct={wantsPct} target={30} color="#F39C12" targetLabel={t("Target")} />
+                <PctBar label={t("Savings")} pct={savePct} target={20} color="#00A884" targetLabel={t("Target")} />
               </div>
             </div>
 

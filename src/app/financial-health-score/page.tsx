@@ -177,7 +177,7 @@ export default function FinancialHealthScore() {
           <div style={{ marginBottom: 'var(--space-8)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 'var(--space-4)' }}>
               <button onClick={() => setStep(step === 0 ? -1 : step - 1)} className="btn btn-secondary btn-sm"><ChevronLeft size={14} /> {t('Back')}</button>
-              <div style={{ fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--text-faint)' }}>Diagnostic {step + 1}/{totalQuestions}</div>
+              <div style={{ fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--text-faint)' }}>{t('Question')} {step + 1}/{totalQuestions}</div>
             </div>
             <div className="progress-bar">
               <div className="progress-fill" style={{ width: `${progress}%`, background: '#F39C12' }} />

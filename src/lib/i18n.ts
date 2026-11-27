@@ -4,7 +4,7 @@ import LanguageDetector from 'i18next-browser-languagedetector';
 import resourcesToBackend from 'i18next-resources-to-backend';
 
 const supportedLngs = [
-  'en', 'es', 'fr', 'de', 'pt', 'ru',
+  'en', 'bg', 'es', 'fr', 'de', 'pt', 'ru',
   'zh-Hans', 'zh-Hant', 'ja', 'ko',
   'ar', 'hi', 'bn', 'id', 'tr', 'vi',
   'it', 'pl', 'th', 'tl', 'nl', 'sv',

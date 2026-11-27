@@ -13,6 +13,7 @@ import {
 
 const LANGUAGES = [
   { code: 'en', label: 'English' },
+  { code: 'bg', label: 'Български' },
   { code: 'ar', label: 'العربية' },
   { code: 'bn', label: 'বাংলা' },
   { code: 'zh', label: '中文' },

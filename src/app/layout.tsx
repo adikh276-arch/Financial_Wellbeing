@@ -51,9 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <I18nProvider>
           <Suspense fallback={null}>
             <AuthGuard>
-              <div className="app-shell">
-                {children}
-              </div>
+              {children}
             </AuthGuard>
           </Suspense>
         </I18nProvider>

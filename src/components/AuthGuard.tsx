@@ -14,22 +14,8 @@ export default function AuthGuard({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [isAuthorized, setIsAuthorized] = useState(() => {
-    if (typeof window !== "undefined") {
-      const isLocal =
-        window.location.hostname === "localhost" ||
-        window.location.hostname === "127.0.0.1" ||
-        process.env.NODE_ENV === "development";
-      if (isLocal) {
-        if (!localStorage.getItem(USER_KEY)) {
-          localStorage.setItem(USER_KEY, "local_dev_user");
-        }
-        return true;
-      }
-      return !!localStorage.getItem(USER_KEY);
-    }
-    return false;
-  });
+  const [mounted, setMounted] = useState(false);
+  const [isAuthorized, setIsAuthorized] = useState(false);
   const processingRef = useRef(false);
 
   const restoreAndNavigate = useCallback((currentPath: string) => {
@@ -45,6 +31,7 @@ export default function AuthGuard({ children }: { children: React.ReactNode }) {
   }, [router]);
 
   useEffect(() => {
+    setMounted(true);
     const userId = localStorage.getItem(USER_KEY);
     const token = searchParams.get("token");
     
@@ -60,10 +47,9 @@ export default function AuthGuard({ children }: { children: React.ReactNode }) {
 
     // 1. Local Testing / Development Bypass
     const isLocal =
-      typeof window !== "undefined" &&
-      (window.location.hostname === "localhost" ||
-        window.location.hostname === "127.0.0.1" ||
-        process.env.NODE_ENV === "development");
+      window.location.hostname === "localhost" ||
+      window.location.hostname === "127.0.0.1" ||
+      process.env.NODE_ENV === "development";
 
     if (!userId && !token && isLocal) {
       const devUserId = "local_dev_user";
@@ -143,13 +129,13 @@ export default function AuthGuard({ children }: { children: React.ReactNode }) {
     }
   }, [pathname, searchParams, router, restoreAndNavigate]);
 
-  if (!isAuthorized) {
+  if (!mounted || !isAuthorized) {
     return (
-      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--bg-page)' }}>
+      <div className="app-shell" style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--bg-page)' }}>
         <p style={{ fontWeight: 600, color: 'var(--text-secondary)' }}>{t("Authenticating...")}</p>
       </div>
     );
   }
 
-  return <>{children}</>;
+  return <div className="app-shell">{children}</div>;
 }

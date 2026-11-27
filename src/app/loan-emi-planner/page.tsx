@@ -57,12 +57,12 @@ function buildAmortization(principal: number, rate: number, tenureMonths: number
   return data;
 }
 
-const CustomTooltip = ({ active, payload, label }: any) => {
-  if (active && payload?.length) {
-    return (
-      <div style={{ background: 'var(--bg-card)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-lg)', padding: '12px 16px', boxShadow: 'var(--shadow-lg)' }}>
-        <div style={{ color: 'var(--text-muted)', marginBottom: 8, fontSize: 10, fontWeight: 800, textTransform: 'uppercase' }}>YEAR {label}</div>
-        {payload.map((p: any) => (
+  const CustomTooltip = ({ active, payload, label }: any) => {
+    if (active && payload?.length) {
+      return (
+        <div style={{ background: 'var(--bg-card)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-lg)', padding: '12px 16px', boxShadow: 'var(--shadow-lg)' }}>
+          <div style={{ color: 'var(--text-muted)', marginBottom: 8, fontSize: 10, fontWeight: 800, textTransform: 'uppercase' }}>{t('YEAR')} {label}</div>
+          {payload.map((p: any) => (
           <div key={p.name} style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 6 }}>
             <div style={{ width: 10, height: 10, borderRadius: '50%', background: p.color }} />
             <span style={{ color: 'var(--text-secondary)', fontSize: 12 }}>{p.name}:</span>

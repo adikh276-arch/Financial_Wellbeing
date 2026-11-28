@@ -132,7 +132,9 @@ export default function AuthGuard({ children }: { children: React.ReactNode }) {
   if (!mounted || !isAuthorized) {
     return (
       <div className="app-shell" style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--bg-page)' }}>
-        <p style={{ fontWeight: 600, color: 'var(--text-secondary)' }}>{t("Authenticating...")}</p>
+        <p suppressHydrationWarning style={{ fontWeight: 600, color: 'var(--text-secondary)' }}>
+          {mounted ? t("Authenticating...") : "Authenticating..."}
+        </p>
       </div>
     );
   }

@@ -5,28 +5,32 @@ import resourcesToBackend from 'i18next-resources-to-backend';
 
 const supportedLngs = [
   'en', 'bg', 'es', 'fr', 'de', 'pt', 'ru',
-  'zh-Hans', 'zh-Hant', 'ja', 'ko',
+  'zh-Hans', 'zh-Hant', 'zh', 'ja', 'ko',
   'ar', 'hi', 'bn', 'id', 'tr', 'vi',
   'it', 'pl', 'th', 'tl', 'nl', 'sv',
   'no', 'da', 'fi', 'cs', 'el', 'ro',
-  'hu', 'uk', 'he', 'ms', 'ta', 'te', 'ur'
+  'hu', 'uk', 'he', 'ms', 'ta', 'te', 'ur',
+  'hr'
 ];
 
 i18n
   .use(resourcesToBackend((language: string, namespace: string) => {
+    // Normalization for Chinese
+    const lang = language === 'zh' ? 'zh-Hans' : language;
     if (namespace === 'common') {
-       return import(`../locales/${language}/common.json`).catch(() => ({}));
+       return import(`../locales/${lang}/common.json`).catch(() => ({}));
     }
     if (namespace === 'share') {
-       return import(`../locales/${language}/share.json`).catch(() => ({}));
+       return import(`../locales/${lang}/share.json`).catch(() => ({}));
     }
     // Load module-specific translations dynamically
-    return import(`../app/${namespace}/i18n/${language}.json`).catch(() => ({}));
+    return import(`../app/${namespace}/i18n/${lang}.json`).catch(() => ({}));
   }))
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
     fallbackLng: 'en',
+    fallbackNS: 'common',
     supportedLngs: supportedLngs,
     ns: ['common', 'share'],
     defaultNS: 'common',

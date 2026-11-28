@@ -282,7 +282,7 @@ export default function DebtManagementPage() {
             }}>
               <CheckCircle size={44} color="white" />
             </div>
-            <p className="label-caps" style={{ color: ACCENT, marginBottom: 8 }}>ACTIVITY COMPLETE</p>
+            <p className="label-caps" style={{ color: ACCENT, marginBottom: 8 }}>{t('ACTIVITY COMPLETE')}</p>
             <h1 className="display-sm" style={{ marginBottom: 'var(--space-4)' }}>{t('Pathway to Freedom! 🎯')}</h1>
             <p style={{ color: 'var(--text-secondary)', fontSize: 'var(--text-md)', lineHeight: 1.6, maxWidth: 380, margin: '0 auto var(--space-10)' }}>
               {t('You now have a proven strategy to eliminate your debt. Consistency is your greatest ally.')}

@@ -13,6 +13,8 @@ import {
 
 const LANGUAGES = [
   { code: 'en', label: 'English' },
+  { code: 'hi', label: 'हिन्दी' },
+  { code: 'hr', label: 'Hrvatski' },
   { code: 'bg', label: 'Български' },
   { code: 'ar', label: 'العربية' },
   { code: 'bn', label: 'বাংলা' },
@@ -20,7 +22,6 @@ const LANGUAGES = [
   { code: 'nl', label: 'Nederlands' },
   { code: 'fr', label: 'Français' },
   { code: 'de', label: 'Deutsch' },
-  { code: 'hi', label: 'हिन्दी' },
   { code: 'id', label: 'Bahasa Indonesia' },
   { code: 'it', label: 'Italiano' },
   { code: 'ja', label: '日本語' },

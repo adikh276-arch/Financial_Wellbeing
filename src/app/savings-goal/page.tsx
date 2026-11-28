@@ -90,7 +90,7 @@ export default function SavingsGoalPage() {
             }}>
               <Target size={40} color={ACCENT} />
             </div>
-            <p className="label-caps" style={{ color: ACCENT, marginBottom: 8 }}>MANIFEST YOUR DREAMS</p>
+            <p className="label-caps" style={{ color: ACCENT, marginBottom: 8 }}>{t('MANIFEST YOUR DREAMS')}</p>
             <h1 className="display-sm" style={{ marginBottom: 'var(--space-4)' }}>
               {t('Dream It. Plan It. Save It.')}
             </h1>
@@ -409,10 +409,10 @@ export default function SavingsGoalPage() {
             }}>
               <span style={{ fontSize: 20, flexShrink: 0, marginTop: 2 }}>💡</span>
               <p style={{ fontSize: 13, color: 'var(--text-secondary)', lineHeight: 1.6, margin: 0 }}>
-                <strong style={{ color: 'var(--text-primary)' }}>Pro Tip: </strong>
-                Set a standing instruction to auto-transfer{' '}
+                <strong style={{ color: 'var(--text-primary)' }}>{t('Pro Tip')}: </strong>
+                {t('Set a standing instruction to auto-transfer')}{' '}
                 <strong style={{ color: ACCENT }}>{fmt.currency(monthly, true)}</strong>{' '}
-                on payday into a dedicated savings account. Automating it means you never miss a month!
+                {t('on payday into a dedicated savings account. Automating it means you never miss a month!')}
               </p>
             </div>
 

@@ -60,7 +60,7 @@ export default function BudgetBuddyPage() {
             }}>
               <PiggyBank size={40} color={ACCENT} />
             </div>
-            <p className="label-caps" style={{ color: ACCENT, marginBottom: 8 }}>NEW ACTIVITY</p>
+            <p className="label-caps" style={{ color: ACCENT, marginBottom: 8 }}>{t('NEW ACTIVITY')}</p>
             <h1 className="display-sm" style={{ marginBottom: 'var(--space-4)' }}>
               {t('Own Your Money, Own Your Life')}
             </h1>
@@ -251,7 +251,7 @@ export default function BudgetBuddyPage() {
             }}>
               <CheckCircle size={44} color="white" />
             </div>
-            <p className="label-caps" style={{ color: '#00A884', marginBottom: 8 }}>ACTIVITY COMPLETE</p>
+            <p className="label-caps" style={{ color: '#00A884', marginBottom: 8 }}>{t('ACTIVITY COMPLETE')}</p>
             <h1 className="display-sm" style={{ marginBottom: 'var(--space-4)' }}>{t('Budget Built! 🎉')}</h1>
             <p style={{ color: 'var(--text-secondary)', fontSize: 'var(--text-md)', lineHeight: 1.6, maxWidth: 380, margin: '0 auto var(--space-10)' }}>
               {t("You've taken a crucial step toward financial freedom. Stick to your plan and review it every month.")}

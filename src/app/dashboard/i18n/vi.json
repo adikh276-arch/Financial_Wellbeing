@@ -956,5 +956,15 @@
   "Debt Management Guide": "Hướng dẫn quản lý nợ",
   "Savings Goal": "Mục tiêu tiết kiệm",
   "Back to Dashboard": "Quay lại bảng điều khiển",
-  "Set Another Goal": "Thiết lập mục tiêu khác"
+  "Set Another Goal": "Thiết lập mục tiêu khác",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

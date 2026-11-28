@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} Stratégia",
   "Asset Allocation Strategy": "Eszköz-allokációs stratégia",
   "Begin Analysis": "Kezdje az elemzést",
   "CAGR": "CAGR",
   "Determine your seed capital": "Határozd meg a magtőtőjét",
-  "Forecasted Wealth ({{period}}Y)": "Előrejelzési vagyon ({{period}}Y)",
   "Gains": "Nyereségek",
   "Generate Portfolio": "Portfólió generálása",
   "Initial Lump Sum": "Kezdeti összeg",
@@ -802,6 +800,7 @@
   "Update Strategy": "Frissítési stratégia",
   "Deploy Goal": "Telepítési cél",
   "{{count}} months": "{{count}} hónapok",
+  "{{strategy}} Strategy": "{{strategy}} Stratégia",
   "Loan & EMI Strategy": "Hitel- és EMI-stratégia",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "Készítsd meg az adósságprofilodat. Számold ki az EMI-ket, a kamathatást, és optimalizáld a visszafizetési életciklusodat intézményi pontossággal.",
   "Recent Evaluations": "Legutóbbi értékelések",
@@ -1017,5 +1016,15 @@
   "Debt Management Guide": "Adósságkezelési útmutató",
   "Savings Goal": "Takarékossági cél",
   "Back to Dashboard": "Vissza az irányítópulthoz",
-  "Set Another Goal": "Újabb cél kitűzése"
+  "Set Another Goal": "Újabb cél kitűzése",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

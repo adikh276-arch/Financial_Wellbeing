@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "Strategi {{strategy}}",
   "Asset Allocation Strategy": "Strategi Peruntukan Aset",
   "Begin Analysis": "Mulakan Analisis",
   "CAGR": "CAGR",
   "Determine your seed capital": "Tentukan modal benih anda",
-  "Forecasted Wealth ({{period}}Y)": "Kekayaan Ramalan ({{period}}Y)",
   "Gains": "Keuntungan",
   "Generate Portfolio": "Jana Portfolio",
   "Initial Lump Sum": "Jumlah Sekaligus Permulaan",
@@ -816,6 +814,7 @@
   "Update Strategy": "Kemas kini Strategi",
   "Deploy Goal": "Matlamat Deploy",
   "{{count}} months": "{{count}} bulan",
+  "{{strategy}} Strategy": "Strategi {{strategy}}",
   "Loan & EMI Strategy": "Strategi Pinjaman & EMI",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "Arkitek profil hutang anda. Kira EMI, kesan faedah dan optimumkan kitaran hayat pembayaran balik anda dengan ketepatan institusi.",
   "Recent Evaluations": "Penilaian Terkini",
@@ -1034,5 +1033,15 @@
   "Debt Management Guide": "Panduan Pengurusan Hutang",
   "Savings Goal": "Matlamat Simpanan",
   "Back to Dashboard": "Kembali ke Papan Pemuka",
-  "Set Another Goal": "Tetapkan Matlamat Lain"
+  "Set Another Goal": "Tetapkan Matlamat Lain",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

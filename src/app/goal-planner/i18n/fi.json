@@ -1,8 +1,8 @@
 {
   "{{count}} active goals_one": "{{count}} aktiivinen goals_one",
   "{{count}} active goals_other": "{{count}} aktiivinen goals_other",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "Takaisin",
   "Category": "Kategoria",
   "Create First Goal": "Luo ensimmäinen tavoite",
@@ -43,6 +43,7 @@
   "Retirement": "Eläkkeelle jääminen",
   "Investment": "Sijoitukset",
   "Other": "Muut",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. Ei hätärahastoa",
   "10. Not Reviewing & Adjusting": "10. En tarkista ja säädä",
   "100+ pieces of content": "100+ sisältöä",
@@ -1013,5 +1014,11 @@
   "Debt Management Guide": "Velanhallintaopas",
   "Savings Goal": "Säästötavoite",
   "Back to Dashboard": "Takaisin ohjausnäkymään",
-  "Set Another Goal": "Aseta uusi tavoite"
+  "Set Another Goal": "Aseta uusi tavoite",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

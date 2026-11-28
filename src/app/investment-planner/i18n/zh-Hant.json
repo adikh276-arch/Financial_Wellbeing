@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}}策略",
   "Asset Allocation Strategy": "資產配置策略",
   "Begin Analysis": "開始分析",
   "CAGR": "年複合年增長率",
   "Determine your seed capital": "確定你的種子資本",
-  "Forecasted Wealth ({{period}}Y)": "預測財富 （{{period}}Y）",
   "Gains": "增益",
   "Generate Portfolio": "產生作品集",
   "Initial Lump Sum": "初始總額",
@@ -822,6 +820,7 @@
   "Update Strategy": "更新策略",
   "Deploy Goal": "部署目標",
   "{{count}} months": "{{count}} 月份",
+  "{{strategy}} Strategy": "{{strategy}}策略",
   "Loan & EMI Strategy": "貸款與分期付款策略",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "設計你的債務結構。計算分期付款、利息影響，並以機構式的精準度優化您的還款生命週期。",
   "Recent Evaluations": "近期評價",
@@ -1040,5 +1039,15 @@
   "Debt Management Guide": "債務管理指南",
   "Savings Goal": "儲蓄目標",
   "Back to Dashboard": "返回儀表板",
-  "Set Another Goal": "設定另一個目標"
+  "Set Another Goal": "設定另一個目標",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

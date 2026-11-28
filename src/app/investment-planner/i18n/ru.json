@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} Стратегия",
   "Asset Allocation Strategy": "Стратегия распределения активов",
   "Begin Analysis": "Начать анализ",
   "CAGR": "Среднегодовой темп роста",
   "Determine your seed capital": "Определите свой стартовый капитал",
-  "Forecasted Wealth ({{period}}Y)": "Прогнозируемое богатство ({{period}}Y)",
   "Gains": "Достижения",
   "Generate Portfolio": "Сгенерировать портфолио",
   "Initial Lump Sum": "Начальная единовременная сумма",
@@ -849,6 +847,7 @@
   "Deploy Goal": "Развернуть цель",
   "{{count}} months": "{{count}} месяцев",
   "investment_form": "инвестиционная_форма",
+  "{{strategy}} Strategy": "{{strategy}}",
   "loan_history": "история_кредита",
   "loan_emi_form": "кредит_еми_форма",
   "loan_form": "форма_кредита",
@@ -933,5 +932,15 @@
   "Debt Management Guide": "Руководство по управлению долгом",
   "Savings Goal": "Цель накопления",
   "Back to Dashboard": "Назад к панели",
-  "Set Another Goal": "Установить новую цель"
+  "Set Another Goal": "Установить новую цель",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

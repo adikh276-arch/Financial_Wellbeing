@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} Strategie",
   "Asset Allocation Strategy": "Vermögensallokationsstrategie",
   "Begin Analysis": "Begin-Analyse",
   "CAGR": "CAGR",
   "Determine your seed capital": "Bestimmen Sie Ihr Startkapital",
-  "Forecasted Wealth ({{period}}Y)": "Prognostizierter Vermögen ({{period}}Y)",
   "Gains": "Gewinne",
   "Generate Portfolio": "Portfolio erstellen",
   "Initial Lump Sum": "Anfängliche Einmalzahlung",
@@ -831,6 +829,7 @@
   "Deploy Goal": "Bereitstellungsziel",
   "{{count}} months": "{{count}} Monate",
   "investment_form": "Anlageform",
+  "{{strategy}} Strategy": "{{strategy}} Strategie",
   "loan_history": "Darlehenshistorie",
   "loan_emi_form": "Loan_emi_form",
   "loan_form": "Darlehensform",
@@ -915,5 +914,15 @@
   "Debt Management Guide": "Schuldenmanagement-Guide",
   "Savings Goal": "Sparziel",
   "Back to Dashboard": "Zurück zum Dashboard",
-  "Set Another Goal": "Weiteres Ziel setzen"
+  "Set Another Goal": "Weiteres Ziel setzen",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

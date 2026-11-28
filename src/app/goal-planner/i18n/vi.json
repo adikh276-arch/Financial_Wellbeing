@@ -1,8 +1,8 @@
 {
   "{{count}} active goals_one": "{{count}} goals_one đang hoạt động",
   "{{count}} active goals_other": "{{count}} goals_other đang hoạt động",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "Quay lại",
   "Category": "Thể loại",
   "Create First Goal": "Tạo mục tiêu đầu tiên",
@@ -43,6 +43,7 @@
   "Retirement": "Nghỉ hưu",
   "Investment": "Đầu tư",
   "Other": "Khác",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. Không có quỹ dự phòng khẩn cấp",
   "10. Not Reviewing & Adjusting": "10. Không xem xét và điều chỉnh",
   "100+ pieces of content": "Hơn 100 nội dung",
@@ -957,5 +958,11 @@
   "Debt Management Guide": "Hướng dẫn quản lý nợ",
   "Savings Goal": "Mục tiêu tiết kiệm",
   "Back to Dashboard": "Quay lại bảng điều khiển",
-  "Set Another Goal": "Thiết lập mục tiêu khác"
+  "Set Another Goal": "Thiết lập mục tiêu khác",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

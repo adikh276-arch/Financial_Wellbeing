@@ -1,8 +1,8 @@
 {
   "{{count}} active goals_one": "{{count}} செயலில் உள்ள goals_one",
   "{{count}} active goals_other": "{{count}} செயலில் உள்ள goals_other",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "மீண்டும்",
   "Category": "பகுப்பு",
   "Create First Goal": "முதல் இலக்கை உருவாக்கவும்",
@@ -43,6 +43,7 @@
   "Retirement": "ஓய்வு பெறுதல்",
   "Investment": "முதலீடு",
   "Other": "மற்றவை",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. அவசர நிதி இல்லை",
   "10. Not Reviewing & Adjusting": "10. மதிப்பாய்வு மற்றும் சரிசெய்தல்",
   "100+ pieces of content": "100+ உள்ளடக்க துண்டுகள்",
@@ -1042,5 +1043,11 @@
   "Debt Management Guide": "கடன் மேலாண்மை வழிகாட்டி",
   "Savings Goal": "சேமிப்பு இலக்கு",
   "Back to Dashboard": "டாஷ்போர்டிற்குத் திரும்பு",
-  "Set Another Goal": "மற்றொரு இலக்கை நிர்ணயி"
+  "Set Another Goal": "மற்றொரு இலக்கை நிர்ணயி",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

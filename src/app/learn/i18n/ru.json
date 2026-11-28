@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. Рассчитайте 50%, 30%, 20% вашего дохода\n2. Перечислите все ежемесячные расходы\n3. Отнесите каждую категорию к потребностям/желаниям/сбережениям\n4. Сравнение с целями\n5. Корректируйте за 2-3 месяца — не ждите идеального сразу",
   "1. No Emergency Fund": "1. Нет экстренного фонда",
   "10 min": "10 мин",
   "10. Not Reviewing & Adjusting": "10. Не пересматривать и корректировать",
@@ -1196,5 +1195,15 @@
   "Debt Management Guide": "Руководство по управлению долгом",
   "Savings Goal": "Цель накопления",
   "Back to Dashboard": "Назад к панели",
-  "Set Another Goal": "Установить новую цель"
+  "Set Another Goal": "Установить новую цель",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

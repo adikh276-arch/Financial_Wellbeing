@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} Strategi",
   "Asset Allocation Strategy": "Strategi Alokasi Aset",
   "Begin Analysis": "Mulai Analisis",
   "CAGR": "CAGR",
   "Determine your seed capital": "Tentukan modal awal Anda",
-  "Forecasted Wealth ({{period}}Y)": "Perkiraan Kekayaan ({{period}}Y)",
   "Gains": "Keuntungan",
   "Generate Portfolio": "Hasilkan Portofolio",
   "Initial Lump Sum": "Lump Sum Awal",
@@ -844,6 +842,7 @@
   "Deploy Goal": "Tujuan Penerapan",
   "{{count}} months": "{{count}} bulan",
   "investment_form": "bentuk_investasi",
+  "{{strategy}} Strategy": "{{strategy}} Strategi",
   "loan_history": "riwayat_pinjaman",
   "loan_emi_form": "pinjaman_emi_form",
   "loan_form": "formulir_pinjaman",
@@ -929,5 +928,15 @@
   "Debt Management Guide": "Panduan Manajemen Utang",
   "Savings Goal": "Target Tabungan",
   "Back to Dashboard": "Kembali ke Dasbor",
-  "Set Another Goal": "Atur Target Lain"
+  "Set Another Goal": "Atur Target Lain",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

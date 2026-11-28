@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. 소득의 50%, 30%, 20%를 계산하세요\n2. 모든 월별 지출을 나열하세요\n3. 각각을 필요/원/저축으로 분류하기\n4. 목표와 비교하기\n5. 2-3개월 동안 조정하세요 - 완벽함을 바로 기대하지 마세요",
   "1. No Emergency Fund": "1. 비상금이 없다",
   "10 min": "10분",
   "10. Not Reviewing & Adjusting": "10. 검토 및 조정 안 됨",
@@ -1197,5 +1196,15 @@
   "Debt Management Guide": "채무 관리 가이드",
   "Savings Goal": "저축 목표",
   "Back to Dashboard": "대시보드로 돌아가기",
-  "Set Another Goal": "다른 목표 설정"
+  "Set Another Goal": "다른 목표 설정",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

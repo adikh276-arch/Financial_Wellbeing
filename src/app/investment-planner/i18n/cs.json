@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} Strategie",
   "Asset Allocation Strategy": "Strategie alokace aktiv",
   "Begin Analysis": "Začněte analýzu",
   "CAGR": "CAGR",
   "Determine your seed capital": "Určete svůj počáteční kapitál",
-  "Forecasted Wealth ({{period}}Y)": "Předpovězené bohatství ({{period}}Y)",
   "Gains": "Zisky",
   "Generate Portfolio": "Generujte portfolio",
   "Initial Lump Sum": "Počáteční jednorázová částka",
@@ -798,6 +796,7 @@
   "Update Strategy": "Strategie aktualizace",
   "Deploy Goal": "Cíl nasazení",
   "{{count}} months": "{{count}} měsíců",
+  "{{strategy}} Strategy": "{{strategy}} Strategie",
   "Loan & EMI Strategy": "Strategie půjček a splátek",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "Navrhněte svůj dluhový profil. Spočítejte splátky splátek, dopad úroků a optimalizujte svůj životní cyklus splácení s institucionální přesností.",
   "Recent Evaluations": "Nedávná hodnocení",
@@ -1007,5 +1006,15 @@
   "Debt Management Guide": "Průvodce správou dluhů",
   "Savings Goal": "Cíl spoření",
   "Back to Dashboard": "Zpět na nástěnku",
-  "Set Another Goal": "Nastavit další cíl"
+  "Set Another Goal": "Nastavit další cíl",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

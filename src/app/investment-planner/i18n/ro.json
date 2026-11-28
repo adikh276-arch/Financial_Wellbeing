@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} Strategie",
   "Asset Allocation Strategy": "Strategia de alocare a activelor",
   "Begin Analysis": "Începeți analiza",
   "CAGR": "CAGR",
   "Determine your seed capital": "Stabilește capitalul tău inițial",
-  "Forecasted Wealth ({{period}}Y)": "Averea prognozată ({{period}}Y)",
   "Gains": "Câștiguri",
   "Generate Portfolio": "Generează portofoliul",
   "Initial Lump Sum": "Sumă forfetară inițială",
@@ -805,6 +803,7 @@
   "Update Strategy": "Strategia de actualizare",
   "Deploy Goal": "Obiectivul de desfășurare",
   "{{count}} months": "{{count}} luni",
+  "{{strategy}} Strategy": "{{strategy}} Strategie",
   "Loan & EMI Strategy": "Strategia de împrumut și rate (rate)",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "Construiește-ți profilul de datorii. Calculați ratele de rate, impactul dobânzilor și optimizați ciclul de viață al rambursării cu precizie instituțională.",
   "Recent Evaluations": "Evaluări recente",
@@ -1015,5 +1014,15 @@
   "Debt Management Guide": "Ghid de gestionare a datoriilor",
   "Savings Goal": "Obiectiv de economisire",
   "Back to Dashboard": "Înapoi la tabloul de bord",
-  "Set Another Goal": "Stabilește un alt obiectiv"
+  "Set Another Goal": "Stabilește un alt obiectiv",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

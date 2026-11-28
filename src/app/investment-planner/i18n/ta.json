@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}}",
   "Asset Allocation Strategy": "சொத்து ஒதுக்கீட்டு உத்தி",
   "Begin Analysis": "பகுப்பாய்வைத் தொடங்குங்கள்",
   "CAGR": "சிஏஜிஆர்",
   "Determine your seed capital": "உங்கள் விதை மூலதனத்தை தீர்மானிக்கவும்",
-  "Forecasted Wealth ({{period}}Y)": "முன்னறிவிக்கப்பட்ட செல்வம் ({{period}}Y)",
   "Gains": "ஆதாயங்கள்",
   "Generate Portfolio": "போர்ட்ஃபோலியோவை உருவாக்கவும்",
   "Initial Lump Sum": "ஆரம்ப மொத்தத் தொகை",
@@ -822,6 +820,7 @@
   "Update Strategy": "மூலோபாயத்தைப் புதுப்பிக்கவும்",
   "Deploy Goal": "இலக்கைப் பயன்படுத்தவும்",
   "{{count}} months": "{{count}} மாதங்கள்",
+  "{{strategy}} Strategy": "{{strategy}}",
   "Loan & EMI Strategy": "கடன் மற்றும் EMI உத்தி",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "உங்கள் கடன் சுயவிவரத்தை உருவாக்குங்கள். EMI-கள், வட்டி தாக்கத்தை கணக்கிடுங்கள் மற்றும் உங்கள் திருப்பிச் செலுத்தும் வாழ்க்கைச் சுழற்சியை நிறுவன துல்லியத்துடன் மேம்படுத்தவும்.",
   "Recent Evaluations": "சமீபத்திய மதிப்பீடுகள்",
@@ -1041,5 +1040,15 @@
   "Debt Management Guide": "கடன் மேலாண்மை வழிகாட்டி",
   "Savings Goal": "சேமிப்பு இலக்கு",
   "Back to Dashboard": "டாஷ்போர்டிற்குத் திரும்பு",
-  "Set Another Goal": "மற்றொரு இலக்கை நிர்ணயி"
+  "Set Another Goal": "மற்றொரு இலக்கை நிர்ணயி",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

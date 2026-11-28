@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} Strategie",
   "Asset Allocation Strategy": "Strategie voor activaalplaatsing",
   "Begin Analysis": "Begin Analyse",
   "CAGR": "CAGR",
   "Determine your seed capital": "Bepaal je startkapitaal",
-  "Forecasted Wealth ({{period}}Y)": "Voorspelde rijkdom ({{period}}Y)",
   "Gains": "Winst",
   "Generate Portfolio": "Genereer een portefeuille",
   "Initial Lump Sum": "Initiële Lump Sum",
@@ -839,6 +837,7 @@
   "Deploy Goal": "Doel implementeren",
   "{{count}} months": "{{count}} maanden",
   "investment_form": "investerings_formulier",
+  "{{strategy}} Strategy": "{{strategy}} Strategie",
   "loan_history": "leninggeschiedenis",
   "loan_emi_form": "lening_emi_formulier",
   "loan_form": "lening_formulier",
@@ -922,5 +921,15 @@
   "Debt Management Guide": "Gids voor schuldbeheer",
   "Savings Goal": "Spaarduel",
   "Back to Dashboard": "Terug naar dashboard",
-  "Set Another Goal": "Ander doel instellen"
+  "Set Another Goal": "Ander doel instellen",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

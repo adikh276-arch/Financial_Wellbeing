@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}}",
   "Asset Allocation Strategy": "Omaisuuden allokointistrategia",
   "Begin Analysis": "Aloita analyysi",
   "CAGR": "CAGR",
   "Determine your seed capital": "Määritä siemenpääomasi",
-  "Forecasted Wealth ({{period}}Y)": "Ennustettu varallisuus ({{period}}Y)",
   "Gains": "Voitot",
   "Generate Portfolio": "Luo portfolio",
   "Initial Lump Sum": "Alkuperäinen kertasumma",
@@ -805,6 +803,7 @@
   "Define Strategic Goal": "Määrittele strateginen tavoite",
   "Update Strategy": "Päivitysstrategia",
   "{{count}} months": "{{count}} kuukaudet",
+  "{{strategy}} Strategy": "{{strategy}}",
   "Loan & EMI Strategy": "Laina- ja EMI-strategia",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "Laadi velkaprofiilisi. Laske EMI:t, korkovaikutukset ja optimoi takaisinmaksun elinkaari institutionaalisella tarkkuudella.",
   "Recent Evaluations": "Viimeaikaiset arviot",
@@ -1012,5 +1011,15 @@
   "Debt Management Guide": "Velanhallintaopas",
   "Savings Goal": "Säästötavoite",
   "Back to Dashboard": "Takaisin ohjausnäkymään",
-  "Set Another Goal": "Aseta uusi tavoite"
+  "Set Another Goal": "Aseta uusi tavoite",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

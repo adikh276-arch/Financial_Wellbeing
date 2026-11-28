@@ -1,8 +1,8 @@
 {
-  "{{count}} active goals_one": "{{count}} active goals_one",
-  "{{count}} active goals_other": "{{count}} active goals_other",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "Înapoi",
   "Category": "Categorie",
   "Create First Goal": "Creează Primul Gol",
@@ -43,6 +43,7 @@
   "Retirement": "Retragerea",
   "Investment": "Investiții",
   "Other": "Altele",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. Fără Fond de Urgență",
   "10. Not Reviewing & Adjusting": "10. Nerevizuirea și ajustarea",
   "100+ pieces of content": "100+ piese de conținut",
@@ -1016,5 +1017,11 @@
   "Debt Management Guide": "Ghid de gestionare a datoriilor",
   "Savings Goal": "Obiectiv de economisire",
   "Back to Dashboard": "Înapoi la tabloul de bord",
-  "Set Another Goal": "Stabilește un alt obiectiv"
+  "Set Another Goal": "Stabilește un alt obiectiv",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

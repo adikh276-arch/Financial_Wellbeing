@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. Beräkna 50 %, 30 %, 20 % av din inkomst\n2. Lista alla månatliga utgifter\n3. Kategorisera varje som behov/vilja/räddning\n4. Jämför med mål\n5. Anpassa under 2-3 månader – förvänta dig inte perfektion direkt",
   "1. No Emergency Fund": "1. Ingen nödfond",
   "10 min": "10 min",
   "10. Not Reviewing & Adjusting": "10. Att inte granska och justera",
@@ -1162,5 +1161,15 @@
   "Debt Management Guide": "Skuldhanteringsguide",
   "Savings Goal": "Sparmål",
   "Back to Dashboard": "Tillbaka till översikten",
-  "Set Another Goal": "Sätt ett annat mål"
+  "Set Another Goal": "Sätt ett annat mål",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

@@ -1,8 +1,8 @@
 {
   "{{count}} active goals_one": "{{count}} aktive goals_one",
   "{{count}} active goals_other": "{{count}} aktive goals_other",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "Tilbage",
   "Category": "Kategori",
   "Create First Goal": "Skab første mål",
@@ -43,6 +43,7 @@
   "Retirement": "Pensionering",
   "Investment": "Investering",
   "Other": "Andet",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. Ingen nødfond",
   "10. Not Reviewing & Adjusting": "10. Ikke at gennemgå og justere",
   "100+ pieces of content": "100+ stykker indhold",
@@ -1002,5 +1003,11 @@
   "Debt Management Guide": "Gældsforvaltningsguide",
   "Savings Goal": "Opsparingsmål",
   "Back to Dashboard": "Tilbage til dashboard",
-  "Set Another Goal": "Sæt et andet mål"
+  "Set Another Goal": "Sæt et andet mål",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

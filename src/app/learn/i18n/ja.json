@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. 収入の50%、30%、20%を計算します\n2. すべての月々の支出を一覧にする\n3. それぞれを必要/欲しい/貯蓄に分類する\n4. ターゲットと比較してください\n5. 2〜3ヶ月かけて調整すること - すぐに完璧になることは期待しないでください",
   "1. No Emergency Fund": "1. 緊急資金なし",
   "10 min": "10分",
   "10. Not Reviewing & Adjusting": "10. 見直しと調整のなさ",
@@ -1199,5 +1198,15 @@
   "Debt Management Guide": "債務管理ガイド",
   "Savings Goal": "貯蓄目標",
   "Back to Dashboard": "ダッシュボードに戻る",
-  "Set Another Goal": "別の目標を設定"
+  "Set Another Goal": "別の目標を設定",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. اپنی آمدنی کا 50٪، 30٪، 20٪ حساب لگائیں۔\n2. تمام ماہانہ اخراجات کی فہرست بنائیں\n3. ہر ایک کو ضرورت/خواہش/بچت کے طور پر درجہ بندی کریں\n4. اہداف سے موازنہ کریں\n5. 2-3 ماہ میں ایڈجسٹ کریں - فوری کمال کی توقع نہ رکھیں",
   "1. No Emergency Fund": "1. کوئی ایمرجنسی فنڈ نہیں",
   "10 min": "10 منٹ",
   "10. Not Reviewing & Adjusting": "10۔ جائزہ نہ لینا اور ایڈجسٹ کرنا",
@@ -1197,5 +1196,15 @@
   "Debt Management Guide": "قرض کے انتظام کی گائیڈ",
   "Savings Goal": "بچت کا ہدف",
   "Back to Dashboard": "ڈیش بورڈ پر واپس جائیں",
-  "Set Another Goal": "ایک اور ہدف طے کریں"
+  "Set Another Goal": "ایک اور ہدف طے کریں",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

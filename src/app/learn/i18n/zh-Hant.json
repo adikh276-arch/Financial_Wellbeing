@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. 計算你收入的50%、30%、20%\n2. 列出所有每月支出\n3. 將每個項目分類為需求/想要/儲蓄\n4. 與目標比較\n5. 在2到3個月內調整——不要期待馬上完美",
   "1. No Emergency Fund": "1. 無緊急基金",
   "10 min": "10分鐘",
   "10. Not Reviewing & Adjusting": "10. 不審閱與調整",
@@ -1197,5 +1196,15 @@
   "Debt Management Guide": "債務管理指南",
   "Savings Goal": "儲蓄目標",
   "Back to Dashboard": "返回儀表板",
-  "Set Another Goal": "設定另一個目標"
+  "Set Another Goal": "設定另一個目標",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

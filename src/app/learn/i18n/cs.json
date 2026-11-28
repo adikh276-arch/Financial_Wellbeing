@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. Spočítejte 50 %, 30 %, 20 % svého příjmu\n2. Seznam všech měsíčních výdajů\n3. Kategorizujte každý podle potřeby/přání/úspory\n4. Porovnejte s cíli\n5. Přizpůsobujte se během 2-3 měsíců – nečekejte hned dokonalost",
   "1. No Emergency Fund": "1. Žádný nouzový fond",
   "10 min": "10 minut",
   "10. Not Reviewing & Adjusting": "10. Nerecenzování a úprava",
@@ -1167,5 +1166,15 @@
   "Debt Management Guide": "Průvodce správou dluhů",
   "Savings Goal": "Cíl spoření",
   "Back to Dashboard": "Zpět na nástěnku",
-  "Set Another Goal": "Nastavit další cíl"
+  "Set Another Goal": "Nastavit další cíl",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} אסטרטגיה",
   "Asset Allocation Strategy": "אסטרטגיית הקצאת נכסים",
   "Begin Analysis": "התחלת ניתוח",
   "CAGR": "CAGR",
   "Determine your seed capital": "קבע את הון הזרעים שלך",
-  "Forecasted Wealth ({{period}}Y)": "עושר צפוי ({{period}}Y)",
   "Gains": "הישגים",
   "Generate Portfolio": "יצירת תיק עבודות",
   "Initial Lump Sum": "סכום חד-פעמי התחלתי",
@@ -823,6 +821,7 @@
   "Update Strategy": "אסטרטגיית עדכון",
   "Deploy Goal": "מטרת פריסה",
   "{{count}} months": "{{count}}",
+  "{{strategy}} Strategy": "{{strategy}} אסטרטגיה",
   "Loan & EMI Strategy": "אסטרטגיית הלוואות ו-EMI",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "ארכיטקט את פרופיל החוב שלך. חשב את התשלומים, השפעת הריבית, ואופטימיזציה של מחזור חיי ההחזר שלך בדיוק מוסדי.",
   "Recent Evaluations": "הערכות אחרונות",
@@ -1040,5 +1039,15 @@
   "Debt Management Guide": "מדריך לניהול חובות",
   "Savings Goal": "יעד חיסכון",
   "Back to Dashboard": "חזרה ללוח הבקרה",
-  "Set Another Goal": "קבע יעד נוסף"
+  "Set Another Goal": "קבע יעד נוסף",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

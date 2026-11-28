@@ -43,6 +43,7 @@
   "Retirement": "Pensjonisttilværelse",
   "Investment": "Investering",
   "Other": "Annet",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. Ingen nødfond",
   "10. Not Reviewing & Adjusting": "10. Ikke gjennomgå og justere",
   "100+ pieces of content": "100+ innholdsbiter",
@@ -1010,5 +1011,11 @@
   "Debt Management Guide": "Gjeldsstyringsguide",
   "Savings Goal": "Sparemal",
   "Back to Dashboard": "Tilbake til dashbord",
-  "Set Another Goal": "Sett et nytt mål"
+  "Set Another Goal": "Sett et nytt mål",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}}",
   "Asset Allocation Strategy": "Chiến lược phân bổ tài sản",
   "Begin Analysis": "Bắt đầu phân tích",
   "CAGR": "Tốc độ CAGR",
   "Determine your seed capital": "Xác định vốn hạt giống của bạn",
-  "Forecasted Wealth ({{period}}Y)": "Dự báo tài sản ({{period}}Y)",
   "Gains": "Lợi nhuận",
   "Generate Portfolio": "Tạo danh mục đầu tư",
   "Initial Lump Sum": "Tiền một lần ban đầu",
@@ -845,6 +843,7 @@
   "Deploy Goal": "Triển khai mục tiêu",
   "{{count}} months": "{{count}} tháng",
   "investment_form": "hình thức đầu tư",
+  "{{strategy}} Strategy": "{{strategy}}",
   "Loan & EMI Strategy": "Chiến lược cho vay & EMI",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "Kiến trúc hồ sơ nợ của bạn. Tính toán EMI, tác động lãi suất và tối ưu hóa vòng đời trả nợ của bạn với độ chính xác về thể chế.",
   "Recent Evaluations": "Đánh giá gần đây",
@@ -956,5 +955,15 @@
   "Debt Management Guide": "Hướng dẫn quản lý nợ",
   "Savings Goal": "Mục tiêu tiết kiệm",
   "Back to Dashboard": "Quay lại bảng điều khiển",
-  "Set Another Goal": "Thiết lập mục tiêu khác"
+  "Set Another Goal": "Thiết lập mục tiêu khác",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

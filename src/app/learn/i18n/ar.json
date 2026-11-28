@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. احسب 50٪، 30٪، 20٪ من دخلك\n2. اذكر جميع النفقات الشهرية\n3. صنف كل واحد حسب حاجة/رغبة/ادخار\n4. قارن مع الأهداف\n5. عدل على مدى 2-3 أشهر - لا تتوقع الكمال فورا",
   "1. No Emergency Fund": "1. لا يوجد صندوق طوارئ",
   "10 min": "10 دقائق",
   "10. Not Reviewing & Adjusting": "10. عدم المراجعة والتعديل",
@@ -1195,5 +1194,15 @@
   "Debt Management Guide": "دليل إدارة الديون",
   "Savings Goal": "هدف الادخار",
   "Back to Dashboard": "العودة إلى لوحة القيادة",
-  "Set Another Goal": "تحديد هدف آخر"
+  "Set Another Goal": "تحديد هدف آخر",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

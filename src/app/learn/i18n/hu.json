@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. Számold ki a jövedelmed 50%, 30%, 20%-át\n2. Sorold fel az összes havi kiadást\n3. Sorold mindegyiket szükség/vágy/megtakarítás szerint\n4. Hasonlítsd össze a célpontokat\n5. Alkalmazkodj 2-3 hónap alatt – ne várj azonnal a tökéletességet",
   "1. No Emergency Fund": "1. Nincs vészhelyzeti alap",
   "10 min": "10 perc",
   "10. Not Reviewing & Adjusting": "10. Nem átvizsgálás és igazítás",
@@ -1173,5 +1172,15 @@
   "Debt Management Guide": "Adósságkezelési útmutató",
   "Savings Goal": "Takarékossági cél",
   "Back to Dashboard": "Vissza az irányítópulthoz",
-  "Set Another Goal": "Újabb cél kitűzése"
+  "Set Another Goal": "Újabb cél kitűzése",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

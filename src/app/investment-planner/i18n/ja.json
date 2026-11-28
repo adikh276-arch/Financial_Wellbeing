@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}}戦略",
   "Asset Allocation Strategy": "資産配分戦略",
   "Begin Analysis": "分析開始",
   "CAGR": "年平均成長率",
   "Determine your seed capital": "シードキャピタルを決めましょう",
-  "Forecasted Wealth ({{period}}Y)": "予測資産({{period}}Y)",
   "Gains": "成果",
   "Generate Portfolio": "ポートフォリオ生成",
   "Initial Lump Sum": "初期一括金",
@@ -852,6 +850,7 @@
   "Deploy Goal": "導入目標",
   "{{count}} months": "{{count}} か月",
   "investment_form": "投資フォーム",
+  "{{strategy}} Strategy": "{{strategy}}戦略",
   "loan_history": "ローン履歴",
   "loan_emi_form": "ローンエミフォーム",
   "loan_form": "ローンフォーム",
@@ -937,5 +936,15 @@
   "Debt Management Guide": "債務管理ガイド",
   "Savings Goal": "貯蓄目標",
   "Back to Dashboard": "ダッシュボードに戻る",
-  "Set Another Goal": "別の目標を設定"
+  "Set Another Goal": "別の目標を設定",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

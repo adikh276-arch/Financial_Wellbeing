@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. உங்கள் வருமானத்தில் 50%, 30%, 20% கணக்கிடுங்கள்\n2. அனைத்து மாதாந்திர செலவுகளையும் பட்டியலிடுங்கள்\n3. ஒவ்வொன்றையும் தேவை / தேவை / சேமிப்பு என வகைப்படுத்துங்கள்\n4. இலக்குகளுடன் ஒப்பிடுக\n5. 2-3 மாதங்களுக்கு மேல் சரிசெய்யவும் - உடனடியாக பரிபூரணத்தை எதிர்பார்க்க வேண்டாம்",
   "1. No Emergency Fund": "1. அவசர நிதி இல்லை",
   "10 min": "10 நிமிடம்",
   "10. Not Reviewing & Adjusting": "10. மதிப்பாய்வு மற்றும் சரிசெய்தல்",
@@ -1198,5 +1197,15 @@
   "Debt Management Guide": "கடன் மேலாண்மை வழிகாட்டி",
   "Savings Goal": "சேமிப்பு இலக்கு",
   "Back to Dashboard": "டாஷ்போர்டிற்குத் திரும்பு",
-  "Set Another Goal": "மற்றொரு இலக்கை நிர்ணயி"
+  "Set Another Goal": "மற்றொரு இலக்கை நிர்ணயி",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

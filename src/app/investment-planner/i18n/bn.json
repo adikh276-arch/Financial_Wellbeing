@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} কৌশল",
   "Asset Allocation Strategy": "সম্পদ বরাদ্দ কৌশল",
   "Begin Analysis": "বিশ্লেষণ শুরু করুন",
   "CAGR": "সিএজিআর",
   "Determine your seed capital": "আপনার বীজ মূলধন নির্ধারণ করুন",
-  "Forecasted Wealth ({{period}}Y)": "পূর্বাভাস দেওয়া সম্পদ ({{period}}Y)",
   "Gains": "লাভ",
   "Generate Portfolio": "পোর্টফোলিও তৈরি করুন",
   "Initial Lump Sum": "প্রারম্ভিক একক অঙ্ক",
@@ -851,6 +849,7 @@
   "Deploy Goal": "লক্ষ্য স্থাপন করুন",
   "{{count}} months": "{{count}} মাস",
   "investment_form": "বিনিয়োগ_ফর্ম",
+  "{{strategy}} Strategy": "{{strategy}} কৌশল",
   "loan_history": "ঋণের_ইতিহাস",
   "loan_emi_form": "ঋণ_ইমি_ফর্ম",
   "loan_form": "ঋণ_ফর্ম",
@@ -935,5 +934,15 @@
   "Debt Management Guide": "ঋণ ব্যবস্থাপনা গাইড",
   "Savings Goal": "সঞ্চয় লক্ষ্য",
   "Back to Dashboard": "ড্যাশবোর্ডে ফিরে যান",
-  "Set Another Goal": "অন্য লক্ষ্য নির্ধারণ করুন"
+  "Set Another Goal": "অন্য লক্ষ্য নির্ধারণ করুন",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

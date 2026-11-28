@@ -1,8 +1,8 @@
 {
   "{{count}} active goals_one": "{{count}} 活跃goals_one",
   "{{count}} active goals_other": "{{count}} 活跃goals_other",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "返回",
   "Category": "类别",
   "Create First Goal": "创建第一个目标",
@@ -43,6 +43,7 @@
   "Retirement": "退休",
   "Investment": "投资",
   "Other": "其他",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. 无应急基金",
   "10. Not Reviewing & Adjusting": "10. 不复审与调整",
   "100+ pieces of content": "100+件内容",
@@ -1041,5 +1042,11 @@
   "Debt Management Guide": "债务管理指南",
   "Savings Goal": "储蓄目标",
   "Back to Dashboard": "返回仪表板",
-  "Set Another Goal": "设定另一个目标"
+  "Set Another Goal": "设定另一个目标",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

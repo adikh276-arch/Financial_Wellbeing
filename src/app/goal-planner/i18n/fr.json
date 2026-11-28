@@ -1,8 +1,8 @@
 {
   "{{count}} active goals_one": "{{count}} actif goals_one",
   "{{count}} active goals_other": "{{count}} actif goals_other",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "Retour",
   "Category": "Catégorie",
   "Create First Goal": "Créer un premier objectif",
@@ -43,6 +43,7 @@
   "Retirement": "Retraite",
   "Investment": "Investissement",
   "Other": "Autres",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. Pas de fonds d'urgence",
   "10. Not Reviewing & Adjusting": "10. Absence de révision et d'ajustement",
   "100+ pieces of content": "Plus de 100 contenus",
@@ -925,5 +926,11 @@
   "Debt Management Guide": "Guide de gestion de la dette",
   "Savings Goal": "Objectif d'épargne",
   "Back to Dashboard": "Retour au tableau de bord",
-  "Set Another Goal": "Définir un autre objectif"
+  "Set Another Goal": "Définir un autre objectif",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

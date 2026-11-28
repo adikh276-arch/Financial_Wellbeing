@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. Obliczaj 50%, 30%, 20% swojego dochodu\n2. Wypisz wszystkie miesięczne wydatki\n3. Kategoryzuj każdą z nich jako potrzebę/chęć/oszczędzanie\n4. Porównaj z celami\n5. Dostosowuj się przez 2-3 miesiące – nie oczekuj od razu perfekcji",
   "1. No Emergency Fund": "1. Brak funduszu awaryjnego",
   "10 min": "10 min",
   "10. Not Reviewing & Adjusting": "10. Brak recenzji i korekt",
@@ -1192,5 +1191,15 @@
   "Debt Management Guide": "Przewodnik zarządzania długiem",
   "Savings Goal": "Cel oszczędnościowy",
   "Back to Dashboard": "Powrót do panelu",
-  "Set Another Goal": "Ustal inny cel"
+  "Set Another Goal": "Ustal inny cel",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

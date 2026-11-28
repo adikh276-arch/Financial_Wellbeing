@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} حکمت عملی",
   "Asset Allocation Strategy": "اثاثہ جات کی تقسیم کی حکمت عملی",
   "Begin Analysis": "تجزیہ شروع کریں",
   "CAGR": "CAGR",
   "Determine your seed capital": "اپنا سیڈ کیپیٹل مقرر کریں",
-  "Forecasted Wealth ({{period}}Y)": "پیش گوئی شدہ دولت ({{period}}Y)",
   "Gains": "فوائد",
   "Generate Portfolio": "پورٹ فولیو تیار کریں",
   "Initial Lump Sum": "ابتدائی یکمشت رقم",
@@ -822,6 +820,7 @@
   "Update Strategy": "حکمت عملی کو اپ ڈیٹ کریں",
   "Deploy Goal": "ڈپلائے گول",
   "{{count}} months": "{{count}} مہینے",
+  "{{strategy}} Strategy": "{{strategy}} حکمت عملی",
   "Loan & EMI Strategy": "قرض اور EMI حکمت عملی",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "اپنا قرض پروفائل تیار کریں۔ ای ایم آئی، سود کے اثرات، اور ادارہ جاتی درستگی کے ساتھ اپنی ادائیگی کی زندگی کو بہتر بنائیں۔",
   "Recent Evaluations": "حالیہ جائزے",
@@ -1041,5 +1040,15 @@
   "Debt Management Guide": "قرض کے انتظام کی گائیڈ",
   "Savings Goal": "بچت کا ہدف",
   "Back to Dashboard": "ڈیش بورڈ پر واپس جائیں",
-  "Set Another Goal": "ایک اور ہدف طے کریں"
+  "Set Another Goal": "ایک اور ہدف طے کریں",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

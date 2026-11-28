@@ -1049,5 +1049,15 @@
   "Debt Management Guide": "అప్పుల నిర్వహణ మార్గదర్శి",
   "Savings Goal": "పొదుపు లక్ష్యం",
   "Back to Dashboard": "డ్యాష్‌బోర్డ్‌కు తిరిగి వెళ్లండి",
-  "Set Another Goal": "మరో లక్ష్యాన్ని నిర్దేశించండి"
+  "Set Another Goal": "మరో లక్ష్యాన్ని నిర్దేశించండి",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

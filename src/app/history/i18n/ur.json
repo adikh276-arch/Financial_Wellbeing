@@ -1050,5 +1050,15 @@
   "Debt Management Guide": "قرض کے انتظام کی گائیڈ",
   "Savings Goal": "بچت کا ہدف",
   "Back to Dashboard": "ڈیش بورڈ پر واپس جائیں",
-  "Set Another Goal": "ایک اور ہدف طے کریں"
+  "Set Another Goal": "ایک اور ہدف طے کریں",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

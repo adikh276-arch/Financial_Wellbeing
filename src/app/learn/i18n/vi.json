@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. Tính 50%, 30%, 20% thu nhập của bạn\n2. Liệt kê tất cả các chi phí hàng tháng\n3. Phân loại từng loại theo nhu cầu / muốn / tiết kiệm\n4. So sánh với mục tiêu\n5. Điều chỉnh trong 2-3 tháng - đừng mong đợi sự hoàn hảo ngay lập tức",
   "1. No Emergency Fund": "1. Không có quỹ khẩn cấp",
   "10 min": "10 phút",
   "10. Not Reviewing & Adjusting": "10. Không xem xét và điều chỉnh",
@@ -1197,5 +1196,15 @@
   "Debt Management Guide": "Hướng dẫn quản lý nợ",
   "Savings Goal": "Mục tiêu tiết kiệm",
   "Back to Dashboard": "Quay lại bảng điều khiển",
-  "Set Another Goal": "Thiết lập mục tiêu khác"
+  "Set Another Goal": "Thiết lập mục tiêu khác",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

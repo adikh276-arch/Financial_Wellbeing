@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} 전략",
   "Asset Allocation Strategy": "자산 배분 전략",
   "Begin Analysis": "분석 시작",
   "CAGR": "연평균 성장률",
   "Determine your seed capital": "시드 자본 정하기",
-  "Forecasted Wealth ({{period}}Y)": "예측 부({{period}}Y)",
   "Gains": "성과는",
   "Generate Portfolio": "포트폴리오 생성",
   "Initial Lump Sum": "초기 일시금",
@@ -850,6 +848,7 @@
   "Deploy Goal": "배포 목표",
   "{{count}} months": "{{count}}개월",
   "investment_form": "투자 형태",
+  "{{strategy}} Strategy": "{{strategy}} 전략",
   "loan_history": "대출 내역",
   "loan_emi_form": "Loan_emi_form",
   "loan_form": "대출 양식",
@@ -935,5 +934,15 @@
   "Debt Management Guide": "채무 관리 가이드",
   "Savings Goal": "저축 목표",
   "Back to Dashboard": "대시보드로 돌아가기",
-  "Set Another Goal": "다른 목표 설정"
+  "Set Another Goal": "다른 목표 설정",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

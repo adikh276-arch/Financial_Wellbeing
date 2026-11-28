@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}}",
   "Asset Allocation Strategy": "Tillgångsallokeringsstrategi",
   "Begin Analysis": "Börja analys",
   "CAGR": "CAGR",
   "Determine your seed capital": "Bestäm ditt startkapital",
-  "Forecasted Wealth ({{period}}Y)": "Prognostiserad förmögenhet ({{period}}Y)",
   "Gains": "Vinster",
   "Generate Portfolio": "Generera portfölj",
   "Initial Lump Sum": "Initial klumpsumma",
@@ -795,6 +793,7 @@
   "Update Strategy": "Uppdateringsstrategi",
   "Deploy Goal": "Utplacera mål",
   "{{count}} months": "{{count}} månader",
+  "{{strategy}} Strategy": "{{strategy}}",
   "Loan & EMI Strategy": "Låne- och EMI-strategi",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "Strukturera din skuldprofil. Beräkna avbetalningar, räntepåverkan och optimera din återbetalningslivscykel med institutionell precision.",
   "Recent Evaluations": "Senaste utvärderingar",
@@ -1000,5 +999,15 @@
   "Debt Management Guide": "Skuldhanteringsguide",
   "Savings Goal": "Sparmål",
   "Back to Dashboard": "Tillbaka till översikten",
-  "Set Another Goal": "Sätt ett annat mål"
+  "Set Another Goal": "Sätt ett annat mål",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

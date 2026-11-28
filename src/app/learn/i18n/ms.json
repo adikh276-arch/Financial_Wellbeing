@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. Kira 50%, 30%, 20% daripada pendapatan anda\n2. Senaraikan semua perbelanjaan bulanan\n3. Kategorikan setiap satu sebagai keperluan/keinginan/simpanan\n4. Bandingkan dengan sasaran\n5. Laraskan lebih daripada 2-3 bulan - jangan mengharapkan kesempurnaan dengan segera",
   "1. No Emergency Fund": "1. Tiada Dana Kecemasan",
   "10 min": "10 minit",
   "10. Not Reviewing & Adjusting": "10. Tidak Mengkaji & Melaraskan",
@@ -1190,5 +1189,15 @@
   "Debt Management Guide": "Panduan Pengurusan Hutang",
   "Savings Goal": "Matlamat Simpanan",
   "Back to Dashboard": "Kembali ke Papan Pemuka",
-  "Set Another Goal": "Tetapkan Matlamat Lain"
+  "Set Another Goal": "Tetapkan Matlamat Lain",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

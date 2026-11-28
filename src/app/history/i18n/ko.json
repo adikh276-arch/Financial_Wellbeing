@@ -945,5 +945,15 @@
   "Debt Management Guide": "채무 관리 가이드",
   "Savings Goal": "저축 목표",
   "Back to Dashboard": "대시보드로 돌아가기",
-  "Set Another Goal": "다른 목표 설정"
+  "Set Another Goal": "다른 목표 설정",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

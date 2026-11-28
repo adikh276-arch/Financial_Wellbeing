@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}} Стратегія",
   "Asset Allocation Strategy": "Стратегія розподілу активів",
   "Begin Analysis": "Почати аналіз",
   "CAGR": "CAGR",
   "Determine your seed capital": "Визначте свій початковий капітал",
-  "Forecasted Wealth ({{period}}Y)": "Прогнозоване багатство ({{period}}Y)",
   "Gains": "Здобутки",
   "Generate Portfolio": "Генерувати портфоліо",
   "Initial Lump Sum": "Початкова сума одноразово",
@@ -819,6 +817,7 @@
   "Update Strategy": "Стратегія оновлення",
   "Deploy Goal": "Мета розгортання",
   "{{count}} months": "{{count}} місяці",
+  "{{strategy}} Strategy": "{{strategy}} Стратегія",
   "Loan & EMI Strategy": "Стратегія позик і боргових боргів",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "Складіть свій профіль боргів. Розраховуйте EMI, вплив відсотків і оптимізуйте життєвий цикл погашення з інституційною точністю.",
   "Recent Evaluations": "Останні оцінки",
@@ -1034,5 +1033,15 @@
   "Debt Management Guide": "Посібник з управління боргом",
   "Savings Goal": "Ціль накопичення",
   "Back to Dashboard": "Назад до панелі",
-  "Set Another Goal": "Встановити нову ціль"
+  "Set Another Goal": "Встановити нову ціль",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

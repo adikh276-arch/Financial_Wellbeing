@@ -2,7 +2,7 @@
   "{{count}} active goals_one": "{{count}} সক্রিয় goals_one",
   "{{count}} active goals_other": "{{count}} সক্রিয় goals_other",
   "{{count}} months_one": "{{count}} মাস_এক",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_other": "{{count}} months",
   "Back": "পিছনে",
   "Category": "ক্যাটাগরি",
   "Create First Goal": "প্রথম গোল তৈরি করুন",
@@ -43,6 +43,7 @@
   "Retirement": "অবসর",
   "Investment": "বিনিয়োগ",
   "Other": "অন্যান্য",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "১. কোনো জরুরি তহবিল নেই",
   "10. Not Reviewing & Adjusting": "১০. পর্যালোচনা ও সমন্বয় না করা",
   "100+ pieces of content": "১০০টিরও বেশি কন্টেন্ট",
@@ -937,5 +938,11 @@
   "Debt Management Guide": "ঋণ ব্যবস্থাপনা গাইড",
   "Savings Goal": "সঞ্চয় লক্ষ্য",
   "Back to Dashboard": "ড্যাশবোর্ডে ফিরে যান",
-  "Set Another Goal": "অন্য লক্ষ্য নির্ধারণ করুন"
+  "Set Another Goal": "অন্য লক্ষ্য নির্ধারণ করুন",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

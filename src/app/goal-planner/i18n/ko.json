@@ -1,7 +1,7 @@
 {
   "{{count}} active goals_one": "{{count}} 활성 goals_one",
   "{{count}} active goals_other": "{{count}} 활성 goals_other",
-  "{{count}} months_one": "{{count}} months_one",
+  "{{count}} months_one": "{{count}} month",
   "{{count}} months_other": "{{count}} 개월_기타",
   "Back": "뒤로",
   "Category": "카테고리",
@@ -43,6 +43,7 @@
   "Retirement": "은퇴",
   "Investment": "투자",
   "Other": "기타",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. 비상 자금 없음",
   "10. Not Reviewing & Adjusting": "10. 검토 및 조정을 하지 않음",
   "100+ pieces of content": "100개 이상의 콘텐츠",
@@ -936,5 +937,11 @@
   "Debt Management Guide": "채무 관리 가이드",
   "Savings Goal": "저축 목표",
   "Back to Dashboard": "대시보드로 돌아가기",
-  "Set Another Goal": "다른 목표 설정"
+  "Set Another Goal": "다른 목표 설정",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

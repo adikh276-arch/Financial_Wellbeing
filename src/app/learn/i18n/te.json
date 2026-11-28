@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. మీ ఆదాయంలో 50%, 30%, 20% లెక్కించండి\n2. అన్ని నెలవారీ ఖర్చులను జాబితా చేయండి\n3. ప్రతి ఒక్కటి అవసరం / కోరిక / పొదుపు అని వర్గీకరించండి\n4. లక్ష్యాలతో పోల్చండి\n5. 2-3 నెలల్లో సర్దుబాటు చేయండి - వెంటనే పరిపూర్ణతను ఆశించవద్దు",
   "1. No Emergency Fund": "1. అత్యవసర నిధి లేదు",
   "10 min": "10 నిమి",
   "10. Not Reviewing & Adjusting": "10. సమీక్ష మరియు సర్దుబాటు చేయకపోవడం",
@@ -1196,5 +1195,15 @@
   "Debt Management Guide": "అప్పుల నిర్వహణ మార్గదర్శి",
   "Savings Goal": "పొదుపు లక్ష్యం",
   "Back to Dashboard": "డ్యాష్‌బోర్డ్‌కు తిరిగి వెళ్లండి",
-  "Set Another Goal": "మరో లక్ష్యాన్ని నిర్దేశించండి"
+  "Set Another Goal": "మరో లక్ష్యాన్ని నిర్దేశించండి",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. Calculează 50%, 30%, 20% din venitul tău\n2. Listează toate cheltuielile lunare\n3. Clasifică fiecare ca nevoie/dorință/economisire\n4. Compară cu țintele\n5. Ajustează-te pe parcursul a 2-3 luni – nu te aștepta la perfecțiune imediat",
   "1. No Emergency Fund": "1. Fără Fond de Urgență",
   "10 min": "10 minute",
   "10. Not Reviewing & Adjusting": "10. Nerevizuirea și ajustarea",
@@ -1175,5 +1174,15 @@
   "Debt Management Guide": "Ghid de gestionare a datoriilor",
   "Savings Goal": "Obiectiv de economisire",
   "Back to Dashboard": "Înapoi la tabloul de bord",
-  "Set Another Goal": "Stabilește un alt obiectiv"
+  "Set Another Goal": "Stabilește un alt obiectiv",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

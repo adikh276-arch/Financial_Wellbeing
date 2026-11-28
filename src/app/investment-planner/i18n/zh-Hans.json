@@ -1,10 +1,8 @@
 {
-  "{{strategy}} Strategy": "{{strategy}}策略",
   "Asset Allocation Strategy": "资产配置策略",
   "Begin Analysis": "开始分析",
   "CAGR": "复合年增长率",
   "Determine your seed capital": "确定你的种子资金",
-  "Forecasted Wealth ({{period}}Y)": "预测财富 （{{period}}Y）",
   "Gains": "收益",
   "Generate Portfolio": "生成作品集",
   "Initial Lump Sum": "初始总额",
@@ -822,6 +820,7 @@
   "Update Strategy": "更新策略",
   "Deploy Goal": "部署目标",
   "{{count}} months": "{{count}}个月",
+  "{{strategy}} Strategy": "{{strategy}}策略",
   "Loan & EMI Strategy": "贷款与分期付款策略",
   "Architect your debt profile. Calculate EMIs, interest impact, and optimize your repayment lifecycle with institutional precision.": "设计你的债务结构。计算分期付款、利息影响，并以机构级的精准优化还款生命周期。",
   "Recent Evaluations": "近期评估",
@@ -1040,5 +1039,15 @@
   "Debt Management Guide": "债务管理指南",
   "Savings Goal": "储蓄目标",
   "Back to Dashboard": "返回仪表板",
-  "Set Another Goal": "设定另一个目标"
+  "Set Another Goal": "设定另一个目标",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

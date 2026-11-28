@@ -1,5 +1,4 @@
 {
-  "1. Calculate 50%, 30%, 20% of your income\n2. List all monthly expenses\n3. Categorize each as need/want/saving\n4. Compare to targets\n5. Adjust over 2-3 months - don't expect perfection immediately": "1. คํานวณ 50%, 30%, 20% ของรายได้ของคุณ\n2. แสดงรายการค่าใช้จ่ายรายเดือนทั้งหมด\n3. จัดหมวดหมู่ตามต้องการ / ต้องการ / ประหยัด\n4. เปรียบเทียบกับเป้าหมาย\n5. ปรับตัวนานกว่า 2-3 เดือน - อย่าคาดหวังความสมบูรณ์แบบในทันที",
   "1. No Emergency Fund": "1. ไม่มีกองทุนฉุกเฉิน",
   "10 min": "10 นาที",
   "10. Not Reviewing & Adjusting": "10. ไม่ทบทวนและปรับเปลี่ยน",
@@ -1186,5 +1185,15 @@
   "Debt Management Guide": "คู่มือการจัดการหนี้",
   "Savings Goal": "เป้าหมายการออม",
   "Back to Dashboard": "กลับสู่แดชบอร์ด",
-  "Set Another Goal": "ตั้งเป้าหมายอื่น"
+  "Set Another Goal": "ตั้งเป้าหมายอื่น",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message",
+  "{{count}} active goals_one": "{{count}} active goal",
+  "{{count}} active goals_other": "{{count}} active goals",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months"
 }

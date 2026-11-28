@@ -1,8 +1,8 @@
 {
   "{{count}} active goals_one": "{{count}} aktibong goals_one",
   "{{count}} active goals_other": "{{count}} aktibong goals_other",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "Bumalik",
   "Category": "Kategorya",
   "Create First Goal": "Lumikha ng Unang Layunin",
@@ -43,6 +43,7 @@
   "Retirement": "Pagreretiro",
   "Investment": "Pamumuhunan",
   "Other": "Iba pa",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. Walang Pondo para sa Emerhensya",
   "10. Not Reviewing & Adjusting": "10. Hindi Pagsusuri at Pagsasaayos",
   "100+ pieces of content": "Mahigit 100 piraso ng nilalaman",
@@ -883,5 +884,11 @@
   "Debt Management Guide": "Gabay sa Pamamahala ng Utang",
   "Savings Goal": "Layunin sa Pag-iipon",
   "Back to Dashboard": "Bumalik sa Dashboard",
-  "Set Another Goal": "Magtakda ng Ibang Layunin"
+  "Set Another Goal": "Magtakda ng Ibang Layunin",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

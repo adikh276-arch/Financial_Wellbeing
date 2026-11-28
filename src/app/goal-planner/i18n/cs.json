@@ -1,8 +1,8 @@
 {
   "{{count}} active goals_one": "{{count}} aktivní goals_one",
   "{{count}} active goals_other": "{{count}} aktivní goals_other",
-  "{{count}} months_one": "{{count}} months_one",
-  "{{count}} months_other": "{{count}} months_other",
+  "{{count}} months_one": "{{count}} month",
+  "{{count}} months_other": "{{count}} months",
   "Back": "Zpět",
   "Category": "Kategorie",
   "Create First Goal": "Vytvořte si první cíl",
@@ -43,6 +43,7 @@
   "Retirement": "Odchod do důchodu",
   "Investment": "Investice",
   "Other": "Ostatní",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. Žádný nouzový fond",
   "10. Not Reviewing & Adjusting": "10. Nerecenzování a úprava",
   "100+ pieces of content": "100+ kusů obsahu",
@@ -1008,5 +1009,11 @@
   "Debt Management Guide": "Průvodce správou dluhů",
   "Savings Goal": "Cíl spoření",
   "Back to Dashboard": "Zpět na nástěnku",
-  "Set Another Goal": "Nastavit další cíl"
+  "Set Another Goal": "Nastavit další cíl",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }

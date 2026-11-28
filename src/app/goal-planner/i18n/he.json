@@ -43,6 +43,7 @@
   "Retirement": "פרישה",
   "Investment": "השקעה",
   "Other": "אחר",
+  "Done for Now": "Done for Now",
   "1. No Emergency Fund": "1. אין קרן חירום",
   "10. Not Reviewing & Adjusting": "10. לא לעבור ביקורת ולהתאים",
   "100+ pieces of content": "100+ פריטי תוכן",
@@ -1040,5 +1041,11 @@
   "Debt Management Guide": "מדריך לניהול חובות",
   "Savings Goal": "יעד חיסכון",
   "Back to Dashboard": "חזרה ללוח הבקרה",
-  "Set Another Goal": "קבע יעד נוסף"
+  "Set Another Goal": "קבע יעד נוסף",
+  "share_progress": "Share Progress",
+  "inspire_others": "Inspire others today",
+  "share_text": "I have done this {{activityName}} in TherapyMantra and really enjoy it you can do it too just follow the link to {{webUrl}}",
+  "share": "Share",
+  "copied": "Copied!",
+  "copy_message": "Copy Message"
 }
